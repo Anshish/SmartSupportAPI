@@ -1,0 +1,10 @@
+cat << 'EOF' >> .gitignore
+bin/
+obj/
+.vs/
+.vscode/
+appsettings.Development.json
+*.user
+*.suo
+.DS_Store
+EOF
